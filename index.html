@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Poll Voting App with Chart.js</title>
+  <link rel="icon" type="image/png" href="voting.webp">
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Poll Voting App</h1>
+
+    <!-- Create Poll -->
+    <div class="create-poll">
+      <h2>Create a Poll</h2>
+      <input type="text" id="poll-question" placeholder="Enter your question"/>
+      <div id="options">
+        <input type="text" class="option" placeholder="Option 1"/>
+        <input type="text" class="option" placeholder="Option 2"/>
+      </div>
+      <button id="add-option">+ Add Option</button>
+      <button id="create-poll">Create Poll</button>
+    </div>
+
+    <!-- Active Poll -->
+    <div class="active-poll" id="active-poll"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
